@@ -1,0 +1,6 @@
+@TransactionWorkflowEngine.Api_HostAddress = http://localhost:5258
+
+GET {{TransactionWorkflowEngine.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="TransactionWorkflowEngine.Api/TransactionWorkflowEngine.Api.csproj" />
+  <Project Path="TransactionWorkflowEngine.Domain/TransactionWorkflowEngine.Domain.csproj" />
+  <Project Path="TransactionWorkflowEngine.Infrastructure/TransactionWorkflowEngine.Infrastructure.csproj" />
+  <Project Path="TransactionWorkflowEngine.Tests/TransactionWorkflowEngine.Tests.csproj" />
+</Solution>
